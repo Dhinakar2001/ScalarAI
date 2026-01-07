@@ -1,0 +1,7 @@
+faker
+numpy
+pandas
+sqlalchemy
+python-dotenv
+openai
+tqdm
